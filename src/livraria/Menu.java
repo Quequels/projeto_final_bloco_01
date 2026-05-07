@@ -70,7 +70,7 @@ import livraria.util.Cores;
 			keyPress();
 			break;
 			
-		case 3:
+		case 3: 
 			System.out.println(Cores.TEXT_PINK + Cores.ANSI_BLACK_BACKGROUND + "    ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ Buscar por Titulo ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹     ");
 			System.out.println("******************************************************");
 			int submenu;
