@@ -6,9 +6,10 @@ public class Manga extends Livro {
 	private boolean colorido;
 	
 	public Manga(String titulo, String autor, String genero, int ano, boolean colorido, int qntd_paginas) {
-		super(titulo, autor, genero, ano);
-		this.qntd_paginas = qntd_paginas;
+		super(titulo, autor, genero, ano, 0);
+		
 		this.colorido = colorido;
+		this.qntd_paginas = qntd_paginas;
 	}
 
 	public int getQntd_paginas() {
@@ -30,6 +31,7 @@ public class Manga extends Livro {
 	@Override
 	public void visualizar() {
 		System.out.println("\nDados do Mangá:");
+		System.out.println("ID: " + this.id_livro);
         System.out.println("Título: " + this.titulo);
         System.out.println("Autor: " + this.autor);
         System.out.println("Gênero: " + this.genero);
